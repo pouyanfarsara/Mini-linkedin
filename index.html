@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini linkedin</title>
+    <link rel="stylesheet" href="style.css">
+    <link href='https://cdn.boxicons.com/fonts/basic/boxicons.min.css' rel='stylesheet'>
+
+</head>
+
+<body>
+    <nav class="menubar">
+        <div class="container">
+
+            <div class="maraz">
+                <div>
+
+                    <div class="logo-section">
+                        <a href="/home"><img src="./images/Logo.png"></a>
+                    </div>
+                </div>
+                <div id="menulist" class="items-section">
+                    <a href="/home" class="item active"><i class='bxr  bxs-home-alt-2'></i>
+                        HOME
+                    </a>
+                    <a href="/home" class="item"><i class='bxr  bx-user'></i>
+                        NETWORK
+                    </a>
+                    <a href="/home" class="item active">
+                        <i class='bxr  bx-briefcase-alt'></i>
+                        JOBS
+                    </a>
+
+
+                    <a href="/home" class="item">
+                        <i class='bxr  bx-message-dots'></i>
+                        CHAT
+                    </a>
+                    <a href="/home" class="item">
+                        <i class='bxr  bx-bell'></i>
+                        NOTICES
+                    </a>
+                </div>
+
+                <div class="search-section">
+                    <img src="./images/search.svg" />
+                    <input type="text" placeholder="Search" />
+                </div>
+
+                <a href="/home" class="user-section">
+                    <img src="./images/user.png" />
+                    <div class="text-section">
+                        <div class="name">SHARMIN AKTER</div>
+                        <div class="view">360 views today<span>+32
+                                <i class='bxr  bxs-arrow-up-right-stroke' style='color:#02b033'></i>
+                            </span></div>
+                    </div>
+
+                </a>
+                <button class="other-section">
+                    <i class='bxr  bxs-dots-horizontal-rounded'></i>
+                    OTHER
+                </button>
+                <div class="menu-icon">
+                    <i class='bxr  bx-menu' onclick="toggleMenu()"></i>
+                </div>
+            </div>
+
+        </div>
+
+    </nav>
+
+    <div class="container">
+        <div class="main">
+
+            <div class="main-content">
+                <div class="submit-content">
+                    <h3>NEW POST</h3>
+                    <div class="inputandicon">
+                        <input placeholder="what's on your mind?">
+                        <div class="images">
+                            <button class="none"><i class='bxr  bx-image'></i> </button>
+                            <button> <i class='bxr  bx-paperclip bx-rotate-90 bx-flip-vertical'></i></button>
+                            <button class="none"><i class='bxr  bx-movie'></i></button>
+                            <button class="share"><i class='bxr  bxs-send' style='color:#ffffff'></i> </button>
+                        </div>
+                    </div>
+
+
+                </div>
+
+                <div class="post">
+                    <div class="user-info">
+                        <div class="username">
+                            <img src="./images/Rectangle 21.png">
+                            <div class="text">
+                                <h3>Nermmen Saif</h3>
+                                <p>UI Designer</p>
+                            </div>
+                        </div>
+
+                        <i class='bxr  bxs-dots-vertical-rounded' style='color:#181818'></i>
+
+                    </div>
+
+                    <div class="main-text">Lorem ipsum dolor sit amet consectetur. Velit facilisi dui viverra ornare a
+                        faucibus a. Adipiscing fringilla eu a quis volutpat mauris ipsum. Ut vel massa felis eget purus
+                        feugiat magna gravida dignissim. Nunc aliquam volutpat vestibulum a amet turpis iaculis arcu
+                        viverra. Molestie turpis est malesuada morbi tincidunt sed dolor commodo ut. Dignissim facilisi
+                        nullam sed tortor sem leo tincidunt blandit ut. Enim consequat nulla egestas sed.</div>
+
+                    <div class="picture-section">
+                        <img src="./images/Imagek.png">
+                    </div>
+
+                    <div class="reaction-share">
+                        <div class="like">
+                            <i class='bxr  bxs-like'></i>
+                            <p>12</p>
+                        </div>
+
+
+
+
+                        <div class="comment-save">
+
+                            <div class="comment">
+                                <i class='bxr  bx-message-bubble'></i>
+                                <p>3</p>
+                            </div>
+                            <div class="save">
+                                <i class='bxr  bxs-bookmark'></i>
+                            </div>
+
+
+                        </div>
+                        <div class="share">
+                            <i class='bxr  bxs-share'></i>
+                            <p>Share</p>
+                        </div>
+                    </div>
+                    <div class="write-comment">
+                        <div class="inputsection"> <img class="user-image" src="./images/user.png">
+                            <input placeholder="Write a comment">
+                        </div>
+                        <div class="imagesection"><i class='bxr  bx-microphone-alt'></i>
+                            <i class='bxr  bx-image'></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="kylifisher">
+                    <div class="info">
+                        <img src="./images/Rectangle 11.png">
+                        <div class="text">
+                            <h3>Kyle Fisher</h3>
+                            <p>product designer at commandor Corp</p>
+                        </div>
+                    </div>
+
+                    <i class='bxr  bxs-dots-vertical-rounded' style='color:#181818'></i>
+                </div>
+
+
+            </div>
+
+
+            <div class="sidebar">
+                <div class="premium">
+                    <img src="./images/Group 2.png">
+                </div>
+
+                <div class="designers">
+                    <div class="info">
+                        <Img src="./images/Rectangle 3.png">
+                        <img class="user-image" src="user.png">
+                        <div class="text">
+                            <h5>SHARMIN AKTER</h5>
+                            <P>I will help you to build User Interface Design for your Business. Open to offers.</P>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="newarticle">
+                    <button>WRITE NEW ARTICLE </button>
+                </div>
+
+                <div class="friends">
+                    <p class="know">People you may know:</p>
+                    <div class="persons">
+                        <div class="person">
+                            <div class="user">
+                                <img src="./images/Ellipse 2.png">
+                                <div class="text">
+                                    <h3>Ivana Aleixo</h3>
+                                    <p>CEO of Apple</p>
+                                </div>
+                            </div>
+                            <div class="connect">
+                                <button>Connect</button>
+                            </div>
+                        </div>
+                        <div class="person">
+                            <div class="user">
+                                <img src="./images/Profile Picture.png">
+                                <div class="text">
+                                    <h3>Ryan Roslaansky</h3>
+                                    <p>CEO of Linkedin</p>
+                                </div>
+                            </div>
+                            <div class="connect">
+                                <button>Connect</button>
+                            </div>
+                        </div>
+                        <div class="person">
+                            <div class="user">
+                                <img src="./images/Ellipse 5.png">
+                                <div class="text">
+                                    <h3>Dylan Field</h3>
+                                    <p>CEO of Figma</p>
+                                </div>
+                            </div>
+                            <div class="connect">
+                                <button>Connect</button>
+                            </div>
+                        </div>
+                    </div>
+                    <P class="seeall">See All</P>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+    <script>
+        let menulist = document.querySelector("#menulist")
+        function toggleMenu() {
+            console.log(menulist.classList)
+            menulist.classList.toggle("active")
+
+        }
+
+    </script>
+</body>
+
+</html>
